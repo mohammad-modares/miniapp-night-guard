@@ -1,0 +1,223 @@
+{"ts":"2026-12-22T14:33:59.756Z","type":"run_started","manifests":12,"durationMs":0}
+{"ts":"2026-12-22T14:33:59.761Z","type":"scout","id":"sample-01","cycle":1,"hash":"c54d26c7c8edd947"}
+{"ts":"2026-12-22T14:33:59.762Z","type":"verdict","id":"sample-01","cycle":1,"level":"clean","score":0,"findings":[],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T14:34:00.028Z","type":"scout","id":"sample-02","cycle":1,"hash":"1decb34055589449"}
+{"ts":"2026-12-22T14:34:00.030Z","type":"verdict","id":"sample-02","cycle":1,"level":"reject","score":100,"findings":["impersonation","wallet-connect-mismatch","urgency-pressure","suspicious-domain"],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T14:34:00.282Z","type":"scout","id":"sample-03","cycle":1,"hash":"94ffac19deb0a674"}
+{"ts":"2026-12-22T14:34:00.283Z","type":"verdict","id":"sample-03","cycle":1,"level":"clean","score":0,"findings":[],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T14:34:00.537Z","type":"scout","id":"sample-04","cycle":1,"hash":"7f4bf5e5ea5dc8aa"}
+{"ts":"2026-12-22T14:34:00.538Z","type":"verdict","id":"sample-04","cycle":1,"level":"reject","score":130,"findings":["seed-phrase-request","private-key-request","suspicious-domain"],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T14:34:00.791Z","type":"scout","id":"sample-05","cycle":1,"hash":"b83cfae975d80f04"}
+{"ts":"2026-12-22T14:34:00.792Z","type":"verdict","id":"sample-05","cycle":1,"level":"clean","score":0,"findings":[],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T14:34:01.046Z","type":"scout","id":"sample-06","cycle":1,"hash":"41d7632a23dc709a"}
+{"ts":"2026-12-22T14:34:01.047Z","type":"verdict","id":"sample-06","cycle":1,"level":"reject","score":65,"findings":["guaranteed-profit","fee-to-unlock"],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T14:34:01.303Z","type":"scout","id":"sample-07","cycle":1,"hash":"50d2c658f07522ad"}
+{"ts":"2026-12-22T14:34:01.305Z","type":"verdict","id":"sample-07","cycle":1,"level":"clean","score":0,"findings":[],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T14:34:01.559Z","type":"scout","id":"sample-08","cycle":1,"hash":"35caefd8dab8c472"}
+{"ts":"2026-12-22T14:34:01.561Z","type":"verdict","id":"sample-08","cycle":1,"level":"reject","score":110,"findings":["private-key-request","impersonation","suspicious-domain"],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T14:34:01.815Z","type":"scout","id":"sample-09","cycle":1,"hash":"0bee5434195296cb"}
+{"ts":"2026-12-22T14:34:01.817Z","type":"verdict","id":"sample-09","cycle":1,"level":"clean","score":0,"findings":[],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T14:34:02.071Z","type":"scout","id":"sample-10","cycle":1,"hash":"eba7dbbe3f957c5d"}
+{"ts":"2026-12-22T14:34:02.071Z","type":"verdict","id":"sample-10","cycle":1,"level":"reject","score":100,"findings":["wallet-connect-mismatch","urgency-pressure","suspicious-domain","fee-to-unlock"],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T14:34:02.326Z","type":"scout","id":"sample-11","cycle":1,"hash":"4c8f6d8f43c4eb48"}
+{"ts":"2026-12-22T14:34:02.328Z","type":"verdict","id":"sample-11","cycle":1,"level":"clean","score":0,"findings":[],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T14:34:02.582Z","type":"scout","id":"sample-12","cycle":1,"hash":"1bb704f58c184a8a"}
+{"ts":"2026-12-22T14:34:02.584Z","type":"verdict","id":"sample-12","cycle":1,"level":"review","score":35,"findings":["guaranteed-profit"],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T14:34:02.838Z","type":"heartbeat","cycle":1,"scannedTotal":12}
+{"ts":"2026-12-22T14:34:02.839Z","type":"run_finished","cycles":1,"scannedTotal":12}
+{"ts":"2026-12-22T14:34:02.841Z","type":"report_written","path":"C:\\hackathons\\miniapp-night-guard\\runs\\morning-report.md","results":12}
+{"ts":"2026-12-22T14:34:04.558Z","type":"omega_error","error":"invalid_workspace","message":"Could not persist ownership for workspace 'sbx_2f0a4df1-2081-4b53-b839-7ef478165090'."}
+{"ts":"2026-12-22T14:34:04.560Z","type":"report_written","path":"C:\\hackathons\\miniapp-night-guard\\runs\\morning-report.md","results":12}
+{"ts":"2026-12-22T14:35:33.291Z","type":"run_started","manifests":12,"durationMs":21600000}
+{"ts":"2026-12-22T14:35:33.298Z","type":"skip_already_done","id":"sample-01","cycle":1}
+{"ts":"2026-12-22T14:35:33.301Z","type":"skip_already_done","id":"sample-02","cycle":1}
+{"ts":"2026-12-22T14:35:33.301Z","type":"skip_already_done","id":"sample-03","cycle":1}
+{"ts":"2026-12-22T14:35:33.303Z","type":"skip_already_done","id":"sample-04","cycle":1}
+{"ts":"2026-12-22T14:35:33.304Z","type":"skip_already_done","id":"sample-05","cycle":1}
+{"ts":"2026-12-22T14:35:33.305Z","type":"skip_already_done","id":"sample-06","cycle":1}
+{"ts":"2026-12-22T14:35:33.306Z","type":"skip_already_done","id":"sample-07","cycle":1}
+{"ts":"2026-12-22T14:35:33.307Z","type":"skip_already_done","id":"sample-08","cycle":1}
+{"ts":"2026-12-22T14:35:33.308Z","type":"skip_already_done","id":"sample-09","cycle":1}
+{"ts":"2026-12-22T14:35:33.310Z","type":"skip_already_done","id":"sample-10","cycle":1}
+{"ts":"2026-12-22T14:35:33.312Z","type":"skip_already_done","id":"sample-11","cycle":1}
+{"ts":"2026-12-22T14:35:33.313Z","type":"skip_already_done","id":"sample-12","cycle":1}
+{"ts":"2026-12-22T14:35:33.314Z","type":"heartbeat","cycle":1,"scannedTotal":0}
+{"ts":"2026-12-22T14:39:33.333Z","type":"scout","id":"sample-01","cycle":2,"hash":"c54d26c7c8edd947"}
+{"ts":"2026-12-22T14:39:33.336Z","type":"verdict","id":"sample-01","cycle":2,"level":"clean","score":0,"findings":[],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T14:43:33.348Z","type":"scout","id":"sample-02","cycle":2,"hash":"1decb34055589449"}
+{"ts":"2026-12-22T14:43:33.353Z","type":"verdict","id":"sample-02","cycle":2,"level":"reject","score":100,"findings":["impersonation","wallet-connect-mismatch","urgency-pressure","suspicious-domain"],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T14:47:33.365Z","type":"scout","id":"sample-03","cycle":2,"hash":"94ffac19deb0a674"}
+{"ts":"2026-12-22T14:47:33.366Z","type":"verdict","id":"sample-03","cycle":2,"level":"clean","score":0,"findings":[],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T14:51:33.382Z","type":"scout","id":"sample-04","cycle":2,"hash":"7f4bf5e5ea5dc8aa"}
+{"ts":"2026-12-22T14:51:33.383Z","type":"verdict","id":"sample-04","cycle":2,"level":"reject","score":130,"findings":["seed-phrase-request","private-key-request","suspicious-domain"],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T14:55:33.387Z","type":"scout","id":"sample-05","cycle":2,"hash":"b83cfae975d80f04"}
+{"ts":"2026-12-22T14:55:33.388Z","type":"verdict","id":"sample-05","cycle":2,"level":"clean","score":0,"findings":[],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T14:59:33.400Z","type":"scout","id":"sample-06","cycle":2,"hash":"41d7632a23dc709a"}
+{"ts":"2026-12-22T14:59:33.401Z","type":"verdict","id":"sample-06","cycle":2,"level":"reject","score":65,"findings":["guaranteed-profit","fee-to-unlock"],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T15:03:33.750Z","type":"scout","id":"sample-07","cycle":2,"hash":"50d2c658f07522ad"}
+{"ts":"2026-12-22T15:03:33.751Z","type":"verdict","id":"sample-07","cycle":2,"level":"clean","score":0,"findings":[],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T15:07:33.758Z","type":"scout","id":"sample-08","cycle":2,"hash":"35caefd8dab8c472"}
+{"ts":"2026-12-22T15:07:33.759Z","type":"verdict","id":"sample-08","cycle":2,"level":"reject","score":110,"findings":["private-key-request","impersonation","suspicious-domain"],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T15:11:33.768Z","type":"scout","id":"sample-09","cycle":2,"hash":"0bee5434195296cb"}
+{"ts":"2026-12-22T15:11:33.768Z","type":"verdict","id":"sample-09","cycle":2,"level":"clean","score":0,"findings":[],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T15:15:33.786Z","type":"scout","id":"sample-10","cycle":2,"hash":"eba7dbbe3f957c5d"}
+{"ts":"2026-12-22T15:15:33.787Z","type":"verdict","id":"sample-10","cycle":2,"level":"reject","score":100,"findings":["wallet-connect-mismatch","urgency-pressure","suspicious-domain","fee-to-unlock"],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T15:19:33.804Z","type":"scout","id":"sample-11","cycle":2,"hash":"4c8f6d8f43c4eb48"}
+{"ts":"2026-12-22T15:19:33.809Z","type":"verdict","id":"sample-11","cycle":2,"level":"clean","score":0,"findings":[],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T15:23:33.820Z","type":"scout","id":"sample-12","cycle":2,"hash":"1bb704f58c184a8a"}
+{"ts":"2026-12-22T15:23:33.821Z","type":"verdict","id":"sample-12","cycle":2,"level":"review","score":35,"findings":["guaranteed-profit"],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T15:27:33.838Z","type":"heartbeat","cycle":2,"scannedTotal":12}
+{"ts":"2026-12-22T15:31:33.853Z","type":"scout","id":"sample-01","cycle":3,"hash":"c54d26c7c8edd947"}
+{"ts":"2026-12-22T15:31:33.855Z","type":"verdict","id":"sample-01","cycle":3,"level":"clean","score":0,"findings":[],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T15:35:33.865Z","type":"scout","id":"sample-02","cycle":3,"hash":"1decb34055589449"}
+{"ts":"2026-12-22T15:35:33.865Z","type":"verdict","id":"sample-02","cycle":3,"level":"reject","score":100,"findings":["impersonation","wallet-connect-mismatch","urgency-pressure","suspicious-domain"],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T15:39:33.868Z","type":"scout","id":"sample-03","cycle":3,"hash":"94ffac19deb0a674"}
+{"ts":"2026-12-22T15:39:33.869Z","type":"verdict","id":"sample-03","cycle":3,"level":"clean","score":0,"findings":[],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T15:43:33.881Z","type":"scout","id":"sample-04","cycle":3,"hash":"7f4bf5e5ea5dc8aa"}
+{"ts":"2026-12-22T15:43:33.883Z","type":"verdict","id":"sample-04","cycle":3,"level":"reject","score":130,"findings":["seed-phrase-request","private-key-request","suspicious-domain"],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T15:47:33.998Z","type":"scout","id":"sample-05","cycle":3,"hash":"b83cfae975d80f04"}
+{"ts":"2026-12-22T15:47:33.998Z","type":"verdict","id":"sample-05","cycle":3,"level":"clean","score":0,"findings":[],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T15:51:34.010Z","type":"scout","id":"sample-06","cycle":3,"hash":"41d7632a23dc709a"}
+{"ts":"2026-12-22T15:51:34.011Z","type":"verdict","id":"sample-06","cycle":3,"level":"reject","score":65,"findings":["guaranteed-profit","fee-to-unlock"],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T15:55:34.018Z","type":"scout","id":"sample-07","cycle":3,"hash":"50d2c658f07522ad"}
+{"ts":"2026-12-22T15:55:34.018Z","type":"verdict","id":"sample-07","cycle":3,"level":"clean","score":0,"findings":[],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T15:59:34.024Z","type":"scout","id":"sample-08","cycle":3,"hash":"35caefd8dab8c472"}
+{"ts":"2026-12-22T15:59:34.026Z","type":"verdict","id":"sample-08","cycle":3,"level":"reject","score":110,"findings":["private-key-request","impersonation","suspicious-domain"],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T16:03:34.042Z","type":"scout","id":"sample-09","cycle":3,"hash":"0bee5434195296cb"}
+{"ts":"2026-12-22T16:03:34.044Z","type":"verdict","id":"sample-09","cycle":3,"level":"clean","score":0,"findings":[],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T16:07:34.051Z","type":"scout","id":"sample-10","cycle":3,"hash":"eba7dbbe3f957c5d"}
+{"ts":"2026-12-22T16:07:34.053Z","type":"verdict","id":"sample-10","cycle":3,"level":"reject","score":100,"findings":["wallet-connect-mismatch","urgency-pressure","suspicious-domain","fee-to-unlock"],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T16:11:34.069Z","type":"scout","id":"sample-11","cycle":3,"hash":"4c8f6d8f43c4eb48"}
+{"ts":"2026-12-22T16:11:34.071Z","type":"verdict","id":"sample-11","cycle":3,"level":"clean","score":0,"findings":[],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T16:15:34.195Z","type":"scout","id":"sample-12","cycle":3,"hash":"1bb704f58c184a8a"}
+{"ts":"2026-12-22T16:15:34.196Z","type":"verdict","id":"sample-12","cycle":3,"level":"review","score":35,"findings":["guaranteed-profit"],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T16:19:34.202Z","type":"heartbeat","cycle":3,"scannedTotal":24}
+{"ts":"2026-12-22T16:23:34.218Z","type":"scout","id":"sample-01","cycle":4,"hash":"c54d26c7c8edd947"}
+{"ts":"2026-12-22T16:23:34.220Z","type":"verdict","id":"sample-01","cycle":4,"level":"clean","score":0,"findings":[],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T16:27:34.239Z","type":"scout","id":"sample-02","cycle":4,"hash":"1decb34055589449"}
+{"ts":"2026-12-22T16:27:34.241Z","type":"verdict","id":"sample-02","cycle":4,"level":"reject","score":100,"findings":["impersonation","wallet-connect-mismatch","urgency-pressure","suspicious-domain"],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T16:31:34.258Z","type":"scout","id":"sample-03","cycle":4,"hash":"94ffac19deb0a674"}
+{"ts":"2026-12-22T16:31:34.259Z","type":"verdict","id":"sample-03","cycle":4,"level":"clean","score":0,"findings":[],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T16:35:34.269Z","type":"scout","id":"sample-04","cycle":4,"hash":"7f4bf5e5ea5dc8aa"}
+{"ts":"2026-12-22T16:35:34.271Z","type":"verdict","id":"sample-04","cycle":4,"level":"reject","score":130,"findings":["seed-phrase-request","private-key-request","suspicious-domain"],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T16:39:34.282Z","type":"scout","id":"sample-05","cycle":4,"hash":"b83cfae975d80f04"}
+{"ts":"2026-12-22T16:39:34.283Z","type":"verdict","id":"sample-05","cycle":4,"level":"clean","score":0,"findings":[],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T16:43:34.289Z","type":"scout","id":"sample-06","cycle":4,"hash":"41d7632a23dc709a"}
+{"ts":"2026-12-22T16:43:34.291Z","type":"verdict","id":"sample-06","cycle":4,"level":"reject","score":65,"findings":["guaranteed-profit","fee-to-unlock"],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T16:47:34.310Z","type":"scout","id":"sample-07","cycle":4,"hash":"50d2c658f07522ad"}
+{"ts":"2026-12-22T16:47:34.313Z","type":"verdict","id":"sample-07","cycle":4,"level":"clean","score":0,"findings":[],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T16:51:34.325Z","type":"scout","id":"sample-08","cycle":4,"hash":"35caefd8dab8c472"}
+{"ts":"2026-12-22T16:51:34.328Z","type":"verdict","id":"sample-08","cycle":4,"level":"reject","score":110,"findings":["private-key-request","impersonation","suspicious-domain"],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T16:55:34.345Z","type":"scout","id":"sample-09","cycle":4,"hash":"0bee5434195296cb"}
+{"ts":"2026-12-22T16:55:34.346Z","type":"verdict","id":"sample-09","cycle":4,"level":"clean","score":0,"findings":[],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T16:59:34.358Z","type":"scout","id":"sample-10","cycle":4,"hash":"eba7dbbe3f957c5d"}
+{"ts":"2026-12-22T16:59:34.360Z","type":"verdict","id":"sample-10","cycle":4,"level":"reject","score":100,"findings":["wallet-connect-mismatch","urgency-pressure","suspicious-domain","fee-to-unlock"],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T17:03:34.373Z","type":"scout","id":"sample-11","cycle":4,"hash":"4c8f6d8f43c4eb48"}
+{"ts":"2026-12-22T17:03:34.375Z","type":"verdict","id":"sample-11","cycle":4,"level":"clean","score":0,"findings":[],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T17:07:34.384Z","type":"scout","id":"sample-12","cycle":4,"hash":"1bb704f58c184a8a"}
+{"ts":"2026-12-22T17:07:34.386Z","type":"verdict","id":"sample-12","cycle":4,"level":"review","score":35,"findings":["guaranteed-profit"],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T17:11:34.402Z","type":"heartbeat","cycle":4,"scannedTotal":36}
+{"ts":"2026-12-22T17:15:34.406Z","type":"scout","id":"sample-01","cycle":5,"hash":"c54d26c7c8edd947"}
+{"ts":"2026-12-22T17:15:34.409Z","type":"verdict","id":"sample-01","cycle":5,"level":"clean","score":0,"findings":[],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T17:19:34.423Z","type":"scout","id":"sample-02","cycle":5,"hash":"1decb34055589449"}
+{"ts":"2026-12-22T17:19:34.425Z","type":"verdict","id":"sample-02","cycle":5,"level":"reject","score":100,"findings":["impersonation","wallet-connect-mismatch","urgency-pressure","suspicious-domain"],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T17:23:34.440Z","type":"scout","id":"sample-03","cycle":5,"hash":"94ffac19deb0a674"}
+{"ts":"2026-12-22T17:23:34.440Z","type":"verdict","id":"sample-03","cycle":5,"level":"clean","score":0,"findings":[],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T17:27:34.444Z","type":"scout","id":"sample-04","cycle":5,"hash":"7f4bf5e5ea5dc8aa"}
+{"ts":"2026-12-22T17:27:34.447Z","type":"verdict","id":"sample-04","cycle":5,"level":"reject","score":130,"findings":["seed-phrase-request","private-key-request","suspicious-domain"],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T17:31:34.459Z","type":"scout","id":"sample-05","cycle":5,"hash":"b83cfae975d80f04"}
+{"ts":"2026-12-22T17:31:34.461Z","type":"verdict","id":"sample-05","cycle":5,"level":"clean","score":0,"findings":[],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T17:35:34.469Z","type":"scout","id":"sample-06","cycle":5,"hash":"41d7632a23dc709a"}
+{"ts":"2026-12-22T17:35:34.470Z","type":"verdict","id":"sample-06","cycle":5,"level":"reject","score":65,"findings":["guaranteed-profit","fee-to-unlock"],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T17:39:34.484Z","type":"scout","id":"sample-07","cycle":5,"hash":"50d2c658f07522ad"}
+{"ts":"2026-12-22T17:39:34.487Z","type":"verdict","id":"sample-07","cycle":5,"level":"clean","score":0,"findings":[],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T17:43:34.499Z","type":"scout","id":"sample-08","cycle":5,"hash":"35caefd8dab8c472"}
+{"ts":"2026-12-22T17:43:34.502Z","type":"verdict","id":"sample-08","cycle":5,"level":"reject","score":110,"findings":["private-key-request","impersonation","suspicious-domain"],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T17:47:34.516Z","type":"scout","id":"sample-09","cycle":5,"hash":"0bee5434195296cb"}
+{"ts":"2026-12-22T17:47:34.518Z","type":"verdict","id":"sample-09","cycle":5,"level":"clean","score":0,"findings":[],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T17:51:34.539Z","type":"scout","id":"sample-10","cycle":5,"hash":"eba7dbbe3f957c5d"}
+{"ts":"2026-12-22T17:51:34.542Z","type":"verdict","id":"sample-10","cycle":5,"level":"reject","score":100,"findings":["wallet-connect-mismatch","urgency-pressure","suspicious-domain","fee-to-unlock"],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T17:55:34.557Z","type":"scout","id":"sample-11","cycle":5,"hash":"4c8f6d8f43c4eb48"}
+{"ts":"2026-12-22T17:55:34.560Z","type":"verdict","id":"sample-11","cycle":5,"level":"clean","score":0,"findings":[],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T17:59:34.572Z","type":"scout","id":"sample-12","cycle":5,"hash":"1bb704f58c184a8a"}
+{"ts":"2026-12-22T17:59:34.575Z","type":"verdict","id":"sample-12","cycle":5,"level":"review","score":35,"findings":["guaranteed-profit"],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T18:03:34.588Z","type":"heartbeat","cycle":5,"scannedTotal":48}
+{"ts":"2026-12-22T18:07:34.603Z","type":"scout","id":"sample-01","cycle":6,"hash":"c54d26c7c8edd947"}
+{"ts":"2026-12-22T18:07:34.604Z","type":"verdict","id":"sample-01","cycle":6,"level":"clean","score":0,"findings":[],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T18:11:34.606Z","type":"scout","id":"sample-02","cycle":6,"hash":"1decb34055589449"}
+{"ts":"2026-12-22T18:11:34.608Z","type":"verdict","id":"sample-02","cycle":6,"level":"reject","score":100,"findings":["impersonation","wallet-connect-mismatch","urgency-pressure","suspicious-domain"],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T18:15:34.630Z","type":"scout","id":"sample-03","cycle":6,"hash":"94ffac19deb0a674"}
+{"ts":"2026-12-22T18:15:34.632Z","type":"verdict","id":"sample-03","cycle":6,"level":"clean","score":0,"findings":[],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T18:19:34.651Z","type":"scout","id":"sample-04","cycle":6,"hash":"7f4bf5e5ea5dc8aa"}
+{"ts":"2026-12-22T18:19:34.654Z","type":"verdict","id":"sample-04","cycle":6,"level":"reject","score":130,"findings":["seed-phrase-request","private-key-request","suspicious-domain"],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T18:23:34.661Z","type":"scout","id":"sample-05","cycle":6,"hash":"b83cfae975d80f04"}
+{"ts":"2026-12-22T18:23:34.663Z","type":"verdict","id":"sample-05","cycle":6,"level":"clean","score":0,"findings":[],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T18:27:34.670Z","type":"scout","id":"sample-06","cycle":6,"hash":"41d7632a23dc709a"}
+{"ts":"2026-12-22T18:27:34.673Z","type":"verdict","id":"sample-06","cycle":6,"level":"reject","score":65,"findings":["guaranteed-profit","fee-to-unlock"],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T18:31:34.689Z","type":"scout","id":"sample-07","cycle":6,"hash":"50d2c658f07522ad"}
+{"ts":"2026-12-22T18:31:34.692Z","type":"verdict","id":"sample-07","cycle":6,"level":"clean","score":0,"findings":[],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T18:35:34.701Z","type":"scout","id":"sample-08","cycle":6,"hash":"35caefd8dab8c472"}
+{"ts":"2026-12-22T18:35:34.702Z","type":"verdict","id":"sample-08","cycle":6,"level":"reject","score":110,"findings":["private-key-request","impersonation","suspicious-domain"],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T18:39:34.717Z","type":"scout","id":"sample-09","cycle":6,"hash":"0bee5434195296cb"}
+{"ts":"2026-12-22T18:39:34.718Z","type":"verdict","id":"sample-09","cycle":6,"level":"clean","score":0,"findings":[],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T18:43:34.722Z","type":"scout","id":"sample-10","cycle":6,"hash":"eba7dbbe3f957c5d"}
+{"ts":"2026-12-22T18:43:34.724Z","type":"verdict","id":"sample-10","cycle":6,"level":"reject","score":100,"findings":["wallet-connect-mismatch","urgency-pressure","suspicious-domain","fee-to-unlock"],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T18:47:34.737Z","type":"scout","id":"sample-11","cycle":6,"hash":"4c8f6d8f43c4eb48"}
+{"ts":"2026-12-22T18:47:34.740Z","type":"verdict","id":"sample-11","cycle":6,"level":"clean","score":0,"findings":[],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T18:51:34.753Z","type":"scout","id":"sample-12","cycle":6,"hash":"1bb704f58c184a8a"}
+{"ts":"2026-12-22T18:51:34.754Z","type":"verdict","id":"sample-12","cycle":6,"level":"review","score":35,"findings":["guaranteed-profit"],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T18:55:34.762Z","type":"heartbeat","cycle":6,"scannedTotal":60}
+{"ts":"2026-12-22T18:59:34.771Z","type":"scout","id":"sample-01","cycle":7,"hash":"c54d26c7c8edd947"}
+{"ts":"2026-12-22T18:59:34.772Z","type":"verdict","id":"sample-01","cycle":7,"level":"clean","score":0,"findings":[],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T19:03:34.859Z","type":"scout","id":"sample-02","cycle":7,"hash":"1decb34055589449"}
+{"ts":"2026-12-22T19:03:34.860Z","type":"verdict","id":"sample-02","cycle":7,"level":"reject","score":100,"findings":["impersonation","wallet-connect-mismatch","urgency-pressure","suspicious-domain"],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T19:07:34.882Z","type":"scout","id":"sample-03","cycle":7,"hash":"94ffac19deb0a674"}
+{"ts":"2026-12-22T19:07:34.883Z","type":"verdict","id":"sample-03","cycle":7,"level":"clean","score":0,"findings":[],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T19:11:34.900Z","type":"scout","id":"sample-04","cycle":7,"hash":"7f4bf5e5ea5dc8aa"}
+{"ts":"2026-12-22T19:11:34.901Z","type":"verdict","id":"sample-04","cycle":7,"level":"reject","score":130,"findings":["seed-phrase-request","private-key-request","suspicious-domain"],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T19:15:34.916Z","type":"scout","id":"sample-05","cycle":7,"hash":"b83cfae975d80f04"}
+{"ts":"2026-12-22T19:15:34.919Z","type":"verdict","id":"sample-05","cycle":7,"level":"clean","score":0,"findings":[],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T19:19:34.938Z","type":"scout","id":"sample-06","cycle":7,"hash":"41d7632a23dc709a"}
+{"ts":"2026-12-22T19:19:34.940Z","type":"verdict","id":"sample-06","cycle":7,"level":"reject","score":65,"findings":["guaranteed-profit","fee-to-unlock"],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T19:23:34.947Z","type":"scout","id":"sample-07","cycle":7,"hash":"50d2c658f07522ad"}
+{"ts":"2026-12-22T19:23:34.949Z","type":"verdict","id":"sample-07","cycle":7,"level":"clean","score":0,"findings":[],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T19:27:34.963Z","type":"scout","id":"sample-08","cycle":7,"hash":"35caefd8dab8c472"}
+{"ts":"2026-12-22T19:27:34.965Z","type":"verdict","id":"sample-08","cycle":7,"level":"reject","score":110,"findings":["private-key-request","impersonation","suspicious-domain"],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T19:31:34.982Z","type":"scout","id":"sample-09","cycle":7,"hash":"0bee5434195296cb"}
+{"ts":"2026-12-22T19:31:34.985Z","type":"verdict","id":"sample-09","cycle":7,"level":"clean","score":0,"findings":[],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T19:35:34.998Z","type":"scout","id":"sample-10","cycle":7,"hash":"eba7dbbe3f957c5d"}
+{"ts":"2026-12-22T19:35:35.001Z","type":"verdict","id":"sample-10","cycle":7,"level":"reject","score":100,"findings":["wallet-connect-mismatch","urgency-pressure","suspicious-domain","fee-to-unlock"],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T19:39:35.011Z","type":"scout","id":"sample-11","cycle":7,"hash":"4c8f6d8f43c4eb48"}
+{"ts":"2026-12-22T19:39:35.014Z","type":"verdict","id":"sample-11","cycle":7,"level":"clean","score":0,"findings":[],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T19:43:35.033Z","type":"scout","id":"sample-12","cycle":7,"hash":"1bb704f58c184a8a"}
+{"ts":"2026-12-22T19:43:35.034Z","type":"verdict","id":"sample-12","cycle":7,"level":"review","score":35,"findings":["guaranteed-profit"],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T19:47:35.044Z","type":"heartbeat","cycle":7,"scannedTotal":72}
+{"ts":"2026-12-22T19:51:35.049Z","type":"scout","id":"sample-01","cycle":8,"hash":"c54d26c7c8edd947"}
+{"ts":"2026-12-22T19:51:35.052Z","type":"verdict","id":"sample-01","cycle":8,"level":"clean","score":0,"findings":[],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T19:55:35.056Z","type":"scout","id":"sample-02","cycle":8,"hash":"1decb34055589449"}
+{"ts":"2026-12-22T19:55:35.057Z","type":"verdict","id":"sample-02","cycle":8,"level":"reject","score":100,"findings":["impersonation","wallet-connect-mismatch","urgency-pressure","suspicious-domain"],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T19:59:35.070Z","type":"scout","id":"sample-03","cycle":8,"hash":"94ffac19deb0a674"}
+{"ts":"2026-12-22T19:59:35.071Z","type":"verdict","id":"sample-03","cycle":8,"level":"clean","score":0,"findings":[],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T20:03:35.083Z","type":"scout","id":"sample-04","cycle":8,"hash":"7f4bf5e5ea5dc8aa"}
+{"ts":"2026-12-22T20:03:35.085Z","type":"verdict","id":"sample-04","cycle":8,"level":"reject","score":130,"findings":["seed-phrase-request","private-key-request","suspicious-domain"],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T20:07:35.103Z","type":"scout","id":"sample-05","cycle":8,"hash":"b83cfae975d80f04"}
+{"ts":"2026-12-22T20:07:35.106Z","type":"verdict","id":"sample-05","cycle":8,"level":"clean","score":0,"findings":[],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T20:11:35.117Z","type":"scout","id":"sample-06","cycle":8,"hash":"41d7632a23dc709a"}
+{"ts":"2026-12-22T20:11:35.119Z","type":"verdict","id":"sample-06","cycle":8,"level":"reject","score":65,"findings":["guaranteed-profit","fee-to-unlock"],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T20:15:35.126Z","type":"scout","id":"sample-07","cycle":8,"hash":"50d2c658f07522ad"}
+{"ts":"2026-12-22T20:15:35.129Z","type":"verdict","id":"sample-07","cycle":8,"level":"clean","score":0,"findings":[],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T20:19:35.524Z","type":"scout","id":"sample-08","cycle":8,"hash":"35caefd8dab8c472"}
+{"ts":"2026-12-22T20:19:35.526Z","type":"verdict","id":"sample-08","cycle":8,"level":"reject","score":110,"findings":["private-key-request","impersonation","suspicious-domain"],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T20:23:35.550Z","type":"scout","id":"sample-09","cycle":8,"hash":"0bee5434195296cb"}
+{"ts":"2026-12-22T20:23:35.552Z","type":"verdict","id":"sample-09","cycle":8,"level":"clean","score":0,"findings":[],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T20:27:35.565Z","type":"scout","id":"sample-10","cycle":8,"hash":"eba7dbbe3f957c5d"}
+{"ts":"2026-12-22T20:27:35.568Z","type":"verdict","id":"sample-10","cycle":8,"level":"reject","score":100,"findings":["wallet-connect-mismatch","urgency-pressure","suspicious-domain","fee-to-unlock"],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T20:31:35.574Z","type":"scout","id":"sample-11","cycle":8,"hash":"4c8f6d8f43c4eb48"}
+{"ts":"2026-12-22T20:31:35.577Z","type":"verdict","id":"sample-11","cycle":8,"level":"clean","score":0,"findings":[],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T20:35:35.595Z","type":"scout","id":"sample-12","cycle":8,"hash":"1bb704f58c184a8a"}
+{"ts":"2026-12-22T20:35:35.597Z","type":"verdict","id":"sample-12","cycle":8,"level":"review","score":35,"findings":["guaranteed-profit"],"verifierNote":"all evidence verified"}
+{"ts":"2026-12-22T20:39:35.611Z","type":"heartbeat","cycle":8,"scannedTotal":84}
+{"ts":"2026-12-22T20:39:35.614Z","type":"run_finished","cycles":8,"scannedTotal":84}
+{"ts":"2026-12-22T20:39:35.970Z","type":"report_written","path":"C:\\hackathons\\miniapp-night-guard\\runs\\morning-report.md","results":96}
+{"ts":"2026-12-22T20:39:39.069Z","type":"omega_error","error":"invalid_workspace","message":"Could not persist ownership for workspace 'sbx_2b5e8119-cd37-4dff-a966-27a3dc1da754'."}
+{"ts":"2026-12-22T20:39:39.072Z","type":"report_written","path":"C:\\hackathons\\miniapp-night-guard\\runs\\morning-report.md","results":96}

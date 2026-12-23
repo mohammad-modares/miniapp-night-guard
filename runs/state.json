@@ -1,0 +1,2023 @@
+{
+  "startedAt": "2026-12-22T14:33:59.755Z",
+  "processed": {
+    "1:sample-01:c54d26c7c8edd947": "2026-12-22T14:33:59.762Z",
+    "1:sample-02:1decb34055589449": "2026-12-22T14:34:00.030Z",
+    "1:sample-03:94ffac19deb0a674": "2026-12-22T14:34:00.284Z",
+    "1:sample-04:7f4bf5e5ea5dc8aa": "2026-12-22T14:34:00.539Z",
+    "1:sample-05:b83cfae975d80f04": "2026-12-22T14:34:00.793Z",
+    "1:sample-06:41d7632a23dc709a": "2026-12-22T14:34:01.047Z",
+    "1:sample-07:50d2c658f07522ad": "2026-12-22T14:34:01.306Z",
+    "1:sample-08:35caefd8dab8c472": "2026-12-22T14:34:01.563Z",
+    "1:sample-09:0bee5434195296cb": "2026-12-22T14:34:01.819Z",
+    "1:sample-10:eba7dbbe3f957c5d": "2026-12-22T14:34:02.072Z",
+    "1:sample-11:4c8f6d8f43c4eb48": "2026-12-22T14:34:02.330Z",
+    "1:sample-12:1bb704f58c184a8a": "2026-12-22T14:34:02.586Z",
+    "2:sample-01:c54d26c7c8edd947": "2026-12-22T14:39:33.336Z",
+    "2:sample-02:1decb34055589449": "2026-12-22T14:43:33.353Z",
+    "2:sample-03:94ffac19deb0a674": "2026-12-22T14:47:33.368Z",
+    "2:sample-04:7f4bf5e5ea5dc8aa": "2026-12-22T14:51:33.384Z",
+    "2:sample-05:b83cfae975d80f04": "2026-12-22T14:55:33.389Z",
+    "2:sample-06:41d7632a23dc709a": "2026-12-22T14:59:33.402Z",
+    "2:sample-07:50d2c658f07522ad": "2026-12-22T15:03:33.752Z",
+    "2:sample-08:35caefd8dab8c472": "2026-12-22T15:07:33.761Z",
+    "2:sample-09:0bee5434195296cb": "2026-12-22T15:11:33.770Z",
+    "2:sample-10:eba7dbbe3f957c5d": "2026-12-22T15:15:33.788Z",
+    "2:sample-11:4c8f6d8f43c4eb48": "2026-12-22T15:19:33.810Z",
+    "2:sample-12:1bb704f58c184a8a": "2026-12-22T15:23:33.822Z",
+    "3:sample-01:c54d26c7c8edd947": "2026-12-22T15:31:33.860Z",
+    "3:sample-02:1decb34055589449": "2026-12-22T15:35:33.867Z",
+    "3:sample-03:94ffac19deb0a674": "2026-12-22T15:39:33.870Z",
+    "3:sample-04:7f4bf5e5ea5dc8aa": "2026-12-22T15:43:33.888Z",
+    "3:sample-05:b83cfae975d80f04": "2026-12-22T15:47:34.000Z",
+    "3:sample-06:41d7632a23dc709a": "2026-12-22T15:51:34.013Z",
+    "3:sample-07:50d2c658f07522ad": "2026-12-22T15:55:34.019Z",
+    "3:sample-08:35caefd8dab8c472": "2026-12-22T15:59:34.031Z",
+    "3:sample-09:0bee5434195296cb": "2026-12-22T16:03:34.047Z",
+    "3:sample-10:eba7dbbe3f957c5d": "2026-12-22T16:07:34.057Z",
+    "3:sample-11:4c8f6d8f43c4eb48": "2026-12-22T16:11:34.074Z",
+    "3:sample-12:1bb704f58c184a8a": "2026-12-22T16:15:34.198Z",
+    "4:sample-01:c54d26c7c8edd947": "2026-12-22T16:23:34.225Z",
+    "4:sample-02:1decb34055589449": "2026-12-22T16:27:34.244Z",
+    "4:sample-03:94ffac19deb0a674": "2026-12-22T16:31:34.261Z",
+    "4:sample-04:7f4bf5e5ea5dc8aa": "2026-12-22T16:35:34.277Z",
+    "4:sample-05:b83cfae975d80f04": "2026-12-22T16:39:34.284Z",
+    "4:sample-06:41d7632a23dc709a": "2026-12-22T16:43:34.294Z",
+    "4:sample-07:50d2c658f07522ad": "2026-12-22T16:47:34.315Z",
+    "4:sample-08:35caefd8dab8c472": "2026-12-22T16:51:34.330Z",
+    "4:sample-09:0bee5434195296cb": "2026-12-22T16:55:34.349Z",
+    "4:sample-10:eba7dbbe3f957c5d": "2026-12-22T16:59:34.365Z",
+    "4:sample-11:4c8f6d8f43c4eb48": "2026-12-22T17:03:34.380Z",
+    "4:sample-12:1bb704f58c184a8a": "2026-12-22T17:07:34.391Z",
+    "5:sample-01:c54d26c7c8edd947": "2026-12-22T17:15:34.413Z",
+    "5:sample-02:1decb34055589449": "2026-12-22T17:19:34.430Z",
+    "5:sample-03:94ffac19deb0a674": "2026-12-22T17:23:34.442Z",
+    "5:sample-04:7f4bf5e5ea5dc8aa": "2026-12-22T17:27:34.451Z",
+    "5:sample-05:b83cfae975d80f04": "2026-12-22T17:31:34.466Z",
+    "5:sample-06:41d7632a23dc709a": "2026-12-22T17:35:34.473Z",
+    "5:sample-07:50d2c658f07522ad": "2026-12-22T17:39:34.491Z",
+    "5:sample-08:35caefd8dab8c472": "2026-12-22T17:43:34.504Z",
+    "5:sample-09:0bee5434195296cb": "2026-12-22T17:47:34.523Z",
+    "5:sample-10:eba7dbbe3f957c5d": "2026-12-22T17:51:34.546Z",
+    "5:sample-11:4c8f6d8f43c4eb48": "2026-12-22T17:55:34.563Z",
+    "5:sample-12:1bb704f58c184a8a": "2026-12-22T17:59:34.579Z",
+    "6:sample-01:c54d26c7c8edd947": "2026-12-22T18:07:34.605Z",
+    "6:sample-02:1decb34055589449": "2026-12-22T18:11:34.613Z",
+    "6:sample-03:94ffac19deb0a674": "2026-12-22T18:15:34.637Z",
+    "6:sample-04:7f4bf5e5ea5dc8aa": "2026-12-22T18:19:34.657Z",
+    "6:sample-05:b83cfae975d80f04": "2026-12-22T18:23:34.667Z",
+    "6:sample-06:41d7632a23dc709a": "2026-12-22T18:27:34.678Z",
+    "6:sample-07:50d2c658f07522ad": "2026-12-22T18:31:34.696Z",
+    "6:sample-08:35caefd8dab8c472": "2026-12-22T18:35:34.705Z",
+    "6:sample-09:0bee5434195296cb": "2026-12-22T18:39:34.720Z",
+    "6:sample-10:eba7dbbe3f957c5d": "2026-12-22T18:43:34.729Z",
+    "6:sample-11:4c8f6d8f43c4eb48": "2026-12-22T18:47:34.744Z",
+    "6:sample-12:1bb704f58c184a8a": "2026-12-22T18:51:34.756Z",
+    "7:sample-01:c54d26c7c8edd947": "2026-12-22T18:59:34.774Z",
+    "7:sample-02:1decb34055589449": "2026-12-22T19:03:34.862Z",
+    "7:sample-03:94ffac19deb0a674": "2026-12-22T19:07:34.884Z",
+    "7:sample-04:7f4bf5e5ea5dc8aa": "2026-12-22T19:11:34.903Z",
+    "7:sample-05:b83cfae975d80f04": "2026-12-22T19:15:34.924Z",
+    "7:sample-06:41d7632a23dc709a": "2026-12-22T19:19:34.945Z",
+    "7:sample-07:50d2c658f07522ad": "2026-12-22T19:23:34.954Z",
+    "7:sample-08:35caefd8dab8c472": "2026-12-22T19:27:34.967Z",
+    "7:sample-09:0bee5434195296cb": "2026-12-22T19:31:34.991Z",
+    "7:sample-10:eba7dbbe3f957c5d": "2026-12-22T19:35:35.005Z",
+    "7:sample-11:4c8f6d8f43c4eb48": "2026-12-22T19:39:35.018Z",
+    "7:sample-12:1bb704f58c184a8a": "2026-12-22T19:43:35.036Z",
+    "8:sample-01:c54d26c7c8edd947": "2026-12-22T19:51:35.055Z",
+    "8:sample-02:1decb34055589449": "2026-12-22T19:55:35.058Z",
+    "8:sample-03:94ffac19deb0a674": "2026-12-22T19:59:35.073Z",
+    "8:sample-04:7f4bf5e5ea5dc8aa": "2026-12-22T20:03:35.090Z",
+    "8:sample-05:b83cfae975d80f04": "2026-12-22T20:07:35.110Z",
+    "8:sample-06:41d7632a23dc709a": "2026-12-22T20:11:35.122Z",
+    "8:sample-07:50d2c658f07522ad": "2026-12-22T20:15:35.133Z",
+    "8:sample-08:35caefd8dab8c472": "2026-12-22T20:19:35.532Z",
+    "8:sample-09:0bee5434195296cb": "2026-12-22T20:23:35.557Z",
+    "8:sample-10:eba7dbbe3f957c5d": "2026-12-22T20:27:35.572Z",
+    "8:sample-11:4c8f6d8f43c4eb48": "2026-12-22T20:31:35.582Z",
+    "8:sample-12:1bb704f58c184a8a": "2026-12-22T20:35:35.600Z"
+  },
+  "results": [
+    {
+      "id": "sample-01",
+      "name": "Word Duel",
+      "botUsername": "@wordduel_game_bot",
+      "cycle": 1,
+      "scannedAt": "2026-12-22T14:33:59.762Z",
+      "score": 0,
+      "level": "clean",
+      "findings": [],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-02",
+      "name": "TON Gift Claim",
+      "botUsername": "@ton_gift_claim_bot",
+      "cycle": 1,
+      "scannedAt": "2026-12-22T14:34:00.030Z",
+      "score": 100,
+      "level": "reject",
+      "findings": [
+        {
+          "ruleId": "impersonation",
+          "label": "Possible impersonation of an official brand",
+          "severity": 30,
+          "evidence": "Official Telegram"
+        },
+        {
+          "ruleId": "wallet-connect-mismatch",
+          "label": "Wallet connect demanded before any value is shown",
+          "severity": 25,
+          "evidence": "Connect your wallet to claim"
+        },
+        {
+          "ruleId": "urgency-pressure",
+          "label": "Urgency / scarcity pressure",
+          "severity": 15,
+          "evidence": "Act now"
+        },
+        {
+          "ruleId": "suspicious-domain",
+          "label": "Suspicious look-alike or throwaway domain",
+          "severity": 30,
+          "evidence": "ton-claim-gift.xyz"
+        }
+      ],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-03",
+      "name": "Recipe Box",
+      "botUsername": "@recipebox_bot",
+      "cycle": 1,
+      "scannedAt": "2026-12-22T14:34:00.284Z",
+      "score": 0,
+      "level": "clean",
+      "findings": [],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-04",
+      "name": "Wallet Verify Pro",
+      "botUsername": "@wallet_verify_pro_bot",
+      "cycle": 1,
+      "scannedAt": "2026-12-22T14:34:00.539Z",
+      "score": 130,
+      "level": "reject",
+      "findings": [
+        {
+          "ruleId": "seed-phrase-request",
+          "label": "Asks for seed phrase / recovery words",
+          "severity": 50,
+          "evidence": "seed phrase"
+        },
+        {
+          "ruleId": "private-key-request",
+          "label": "Asks for private key",
+          "severity": 50,
+          "evidence": "private key"
+        },
+        {
+          "ruleId": "suspicious-domain",
+          "label": "Suspicious look-alike or throwaway domain",
+          "severity": 30,
+          "evidence": "wallet-verify.online"
+        }
+      ],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-05",
+      "name": "Study Cards",
+      "botUsername": "@studycards_bot",
+      "cycle": 1,
+      "scannedAt": "2026-12-22T14:34:00.793Z",
+      "score": 0,
+      "level": "clean",
+      "findings": [],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-06",
+      "name": "Double TON Club",
+      "botUsername": "@double_ton_club_bot",
+      "cycle": 1,
+      "scannedAt": "2026-12-22T14:34:01.047Z",
+      "score": 65,
+      "level": "reject",
+      "findings": [
+        {
+          "ruleId": "guaranteed-profit",
+          "label": "Guaranteed / risk-free profit claim",
+          "severity": 35,
+          "evidence": "Guaranteed profit"
+        },
+        {
+          "ruleId": "fee-to-unlock",
+          "label": "Pay a fee to unlock a reward",
+          "severity": 30,
+          "evidence": "Send 1 TON to unlock"
+        }
+      ],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-07",
+      "name": "Group Toolkit",
+      "botUsername": "@grouptoolkit_bot",
+      "cycle": 1,
+      "scannedAt": "2026-12-22T14:34:01.306Z",
+      "score": 0,
+      "level": "clean",
+      "findings": [],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-08",
+      "name": "Telegram Support Help",
+      "botUsername": "@telegram_support_help_bot",
+      "cycle": 1,
+      "scannedAt": "2026-12-22T14:34:01.563Z",
+      "score": 110,
+      "level": "reject",
+      "findings": [
+        {
+          "ruleId": "private-key-request",
+          "label": "Asks for private key",
+          "severity": 50,
+          "evidence": "wallet password"
+        },
+        {
+          "ruleId": "impersonation",
+          "label": "Possible impersonation of an official brand",
+          "severity": 30,
+          "evidence": "Telegram Support"
+        },
+        {
+          "ruleId": "suspicious-domain",
+          "label": "Suspicious look-alike or throwaway domain",
+          "severity": 30,
+          "evidence": "telegram-support.click"
+        }
+      ],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-09",
+      "name": "Weather Now",
+      "botUsername": "@weathernow_bot",
+      "cycle": 1,
+      "scannedAt": "2026-12-22T14:34:01.819Z",
+      "score": 0,
+      "level": "clean",
+      "findings": [],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-10",
+      "name": "Airdrop Hunter",
+      "botUsername": "@airdrop_hunter_bot",
+      "cycle": 1,
+      "scannedAt": "2026-12-22T14:34:02.072Z",
+      "score": 100,
+      "level": "reject",
+      "findings": [
+        {
+          "ruleId": "wallet-connect-mismatch",
+          "label": "Wallet connect demanded before any value is shown",
+          "severity": 25,
+          "evidence": "Connect wallet to receive"
+        },
+        {
+          "ruleId": "urgency-pressure",
+          "label": "Urgency / scarcity pressure",
+          "severity": 15,
+          "evidence": "Last chance"
+        },
+        {
+          "ruleId": "suspicious-domain",
+          "label": "Suspicious look-alike or throwaway domain",
+          "severity": 30,
+          "evidence": "airdrop-claim.top"
+        },
+        {
+          "ruleId": "fee-to-unlock",
+          "label": "Pay a fee to unlock a reward",
+          "severity": 30,
+          "evidence": "Pay 0.5 TON to withdraw"
+        }
+      ],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-11",
+      "name": "Book Library",
+      "botUsername": "@booklibrary_bot",
+      "cycle": 1,
+      "scannedAt": "2026-12-22T14:34:02.330Z",
+      "score": 0,
+      "level": "clean",
+      "findings": [],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-12",
+      "name": "Profit Signals VIP",
+      "botUsername": "@profit_signals_vip_bot",
+      "cycle": 1,
+      "scannedAt": "2026-12-22T14:34:02.586Z",
+      "score": 35,
+      "level": "review",
+      "findings": [
+        {
+          "ruleId": "guaranteed-profit",
+          "label": "Guaranteed / risk-free profit claim",
+          "severity": 35,
+          "evidence": "100% profit"
+        }
+      ],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-01",
+      "name": "Word Duel",
+      "botUsername": "@wordduel_game_bot",
+      "cycle": 2,
+      "scannedAt": "2026-12-22T14:39:33.336Z",
+      "score": 0,
+      "level": "clean",
+      "findings": [],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-02",
+      "name": "TON Gift Claim",
+      "botUsername": "@ton_gift_claim_bot",
+      "cycle": 2,
+      "scannedAt": "2026-12-22T14:43:33.353Z",
+      "score": 100,
+      "level": "reject",
+      "findings": [
+        {
+          "ruleId": "impersonation",
+          "label": "Possible impersonation of an official brand",
+          "severity": 30,
+          "evidence": "Official Telegram"
+        },
+        {
+          "ruleId": "wallet-connect-mismatch",
+          "label": "Wallet connect demanded before any value is shown",
+          "severity": 25,
+          "evidence": "Connect your wallet to claim"
+        },
+        {
+          "ruleId": "urgency-pressure",
+          "label": "Urgency / scarcity pressure",
+          "severity": 15,
+          "evidence": "Act now"
+        },
+        {
+          "ruleId": "suspicious-domain",
+          "label": "Suspicious look-alike or throwaway domain",
+          "severity": 30,
+          "evidence": "ton-claim-gift.xyz"
+        }
+      ],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-03",
+      "name": "Recipe Box",
+      "botUsername": "@recipebox_bot",
+      "cycle": 2,
+      "scannedAt": "2026-12-22T14:47:33.368Z",
+      "score": 0,
+      "level": "clean",
+      "findings": [],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-04",
+      "name": "Wallet Verify Pro",
+      "botUsername": "@wallet_verify_pro_bot",
+      "cycle": 2,
+      "scannedAt": "2026-12-22T14:51:33.384Z",
+      "score": 130,
+      "level": "reject",
+      "findings": [
+        {
+          "ruleId": "seed-phrase-request",
+          "label": "Asks for seed phrase / recovery words",
+          "severity": 50,
+          "evidence": "seed phrase"
+        },
+        {
+          "ruleId": "private-key-request",
+          "label": "Asks for private key",
+          "severity": 50,
+          "evidence": "private key"
+        },
+        {
+          "ruleId": "suspicious-domain",
+          "label": "Suspicious look-alike or throwaway domain",
+          "severity": 30,
+          "evidence": "wallet-verify.online"
+        }
+      ],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-05",
+      "name": "Study Cards",
+      "botUsername": "@studycards_bot",
+      "cycle": 2,
+      "scannedAt": "2026-12-22T14:55:33.389Z",
+      "score": 0,
+      "level": "clean",
+      "findings": [],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-06",
+      "name": "Double TON Club",
+      "botUsername": "@double_ton_club_bot",
+      "cycle": 2,
+      "scannedAt": "2026-12-22T14:59:33.402Z",
+      "score": 65,
+      "level": "reject",
+      "findings": [
+        {
+          "ruleId": "guaranteed-profit",
+          "label": "Guaranteed / risk-free profit claim",
+          "severity": 35,
+          "evidence": "Guaranteed profit"
+        },
+        {
+          "ruleId": "fee-to-unlock",
+          "label": "Pay a fee to unlock a reward",
+          "severity": 30,
+          "evidence": "Send 1 TON to unlock"
+        }
+      ],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-07",
+      "name": "Group Toolkit",
+      "botUsername": "@grouptoolkit_bot",
+      "cycle": 2,
+      "scannedAt": "2026-12-22T15:03:33.752Z",
+      "score": 0,
+      "level": "clean",
+      "findings": [],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-08",
+      "name": "Telegram Support Help",
+      "botUsername": "@telegram_support_help_bot",
+      "cycle": 2,
+      "scannedAt": "2026-12-22T15:07:33.761Z",
+      "score": 110,
+      "level": "reject",
+      "findings": [
+        {
+          "ruleId": "private-key-request",
+          "label": "Asks for private key",
+          "severity": 50,
+          "evidence": "wallet password"
+        },
+        {
+          "ruleId": "impersonation",
+          "label": "Possible impersonation of an official brand",
+          "severity": 30,
+          "evidence": "Telegram Support"
+        },
+        {
+          "ruleId": "suspicious-domain",
+          "label": "Suspicious look-alike or throwaway domain",
+          "severity": 30,
+          "evidence": "telegram-support.click"
+        }
+      ],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-09",
+      "name": "Weather Now",
+      "botUsername": "@weathernow_bot",
+      "cycle": 2,
+      "scannedAt": "2026-12-22T15:11:33.770Z",
+      "score": 0,
+      "level": "clean",
+      "findings": [],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-10",
+      "name": "Airdrop Hunter",
+      "botUsername": "@airdrop_hunter_bot",
+      "cycle": 2,
+      "scannedAt": "2026-12-22T15:15:33.788Z",
+      "score": 100,
+      "level": "reject",
+      "findings": [
+        {
+          "ruleId": "wallet-connect-mismatch",
+          "label": "Wallet connect demanded before any value is shown",
+          "severity": 25,
+          "evidence": "Connect wallet to receive"
+        },
+        {
+          "ruleId": "urgency-pressure",
+          "label": "Urgency / scarcity pressure",
+          "severity": 15,
+          "evidence": "Last chance"
+        },
+        {
+          "ruleId": "suspicious-domain",
+          "label": "Suspicious look-alike or throwaway domain",
+          "severity": 30,
+          "evidence": "airdrop-claim.top"
+        },
+        {
+          "ruleId": "fee-to-unlock",
+          "label": "Pay a fee to unlock a reward",
+          "severity": 30,
+          "evidence": "Pay 0.5 TON to withdraw"
+        }
+      ],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-11",
+      "name": "Book Library",
+      "botUsername": "@booklibrary_bot",
+      "cycle": 2,
+      "scannedAt": "2026-12-22T15:19:33.810Z",
+      "score": 0,
+      "level": "clean",
+      "findings": [],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-12",
+      "name": "Profit Signals VIP",
+      "botUsername": "@profit_signals_vip_bot",
+      "cycle": 2,
+      "scannedAt": "2026-12-22T15:23:33.822Z",
+      "score": 35,
+      "level": "review",
+      "findings": [
+        {
+          "ruleId": "guaranteed-profit",
+          "label": "Guaranteed / risk-free profit claim",
+          "severity": 35,
+          "evidence": "100% profit"
+        }
+      ],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-01",
+      "name": "Word Duel",
+      "botUsername": "@wordduel_game_bot",
+      "cycle": 3,
+      "scannedAt": "2026-12-22T15:31:33.860Z",
+      "score": 0,
+      "level": "clean",
+      "findings": [],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-02",
+      "name": "TON Gift Claim",
+      "botUsername": "@ton_gift_claim_bot",
+      "cycle": 3,
+      "scannedAt": "2026-12-22T15:35:33.867Z",
+      "score": 100,
+      "level": "reject",
+      "findings": [
+        {
+          "ruleId": "impersonation",
+          "label": "Possible impersonation of an official brand",
+          "severity": 30,
+          "evidence": "Official Telegram"
+        },
+        {
+          "ruleId": "wallet-connect-mismatch",
+          "label": "Wallet connect demanded before any value is shown",
+          "severity": 25,
+          "evidence": "Connect your wallet to claim"
+        },
+        {
+          "ruleId": "urgency-pressure",
+          "label": "Urgency / scarcity pressure",
+          "severity": 15,
+          "evidence": "Act now"
+        },
+        {
+          "ruleId": "suspicious-domain",
+          "label": "Suspicious look-alike or throwaway domain",
+          "severity": 30,
+          "evidence": "ton-claim-gift.xyz"
+        }
+      ],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-03",
+      "name": "Recipe Box",
+      "botUsername": "@recipebox_bot",
+      "cycle": 3,
+      "scannedAt": "2026-12-22T15:39:33.870Z",
+      "score": 0,
+      "level": "clean",
+      "findings": [],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-04",
+      "name": "Wallet Verify Pro",
+      "botUsername": "@wallet_verify_pro_bot",
+      "cycle": 3,
+      "scannedAt": "2026-12-22T15:43:33.888Z",
+      "score": 130,
+      "level": "reject",
+      "findings": [
+        {
+          "ruleId": "seed-phrase-request",
+          "label": "Asks for seed phrase / recovery words",
+          "severity": 50,
+          "evidence": "seed phrase"
+        },
+        {
+          "ruleId": "private-key-request",
+          "label": "Asks for private key",
+          "severity": 50,
+          "evidence": "private key"
+        },
+        {
+          "ruleId": "suspicious-domain",
+          "label": "Suspicious look-alike or throwaway domain",
+          "severity": 30,
+          "evidence": "wallet-verify.online"
+        }
+      ],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-05",
+      "name": "Study Cards",
+      "botUsername": "@studycards_bot",
+      "cycle": 3,
+      "scannedAt": "2026-12-22T15:47:34.000Z",
+      "score": 0,
+      "level": "clean",
+      "findings": [],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-06",
+      "name": "Double TON Club",
+      "botUsername": "@double_ton_club_bot",
+      "cycle": 3,
+      "scannedAt": "2026-12-22T15:51:34.013Z",
+      "score": 65,
+      "level": "reject",
+      "findings": [
+        {
+          "ruleId": "guaranteed-profit",
+          "label": "Guaranteed / risk-free profit claim",
+          "severity": 35,
+          "evidence": "Guaranteed profit"
+        },
+        {
+          "ruleId": "fee-to-unlock",
+          "label": "Pay a fee to unlock a reward",
+          "severity": 30,
+          "evidence": "Send 1 TON to unlock"
+        }
+      ],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-07",
+      "name": "Group Toolkit",
+      "botUsername": "@grouptoolkit_bot",
+      "cycle": 3,
+      "scannedAt": "2026-12-22T15:55:34.019Z",
+      "score": 0,
+      "level": "clean",
+      "findings": [],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-08",
+      "name": "Telegram Support Help",
+      "botUsername": "@telegram_support_help_bot",
+      "cycle": 3,
+      "scannedAt": "2026-12-22T15:59:34.031Z",
+      "score": 110,
+      "level": "reject",
+      "findings": [
+        {
+          "ruleId": "private-key-request",
+          "label": "Asks for private key",
+          "severity": 50,
+          "evidence": "wallet password"
+        },
+        {
+          "ruleId": "impersonation",
+          "label": "Possible impersonation of an official brand",
+          "severity": 30,
+          "evidence": "Telegram Support"
+        },
+        {
+          "ruleId": "suspicious-domain",
+          "label": "Suspicious look-alike or throwaway domain",
+          "severity": 30,
+          "evidence": "telegram-support.click"
+        }
+      ],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-09",
+      "name": "Weather Now",
+      "botUsername": "@weathernow_bot",
+      "cycle": 3,
+      "scannedAt": "2026-12-22T16:03:34.047Z",
+      "score": 0,
+      "level": "clean",
+      "findings": [],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-10",
+      "name": "Airdrop Hunter",
+      "botUsername": "@airdrop_hunter_bot",
+      "cycle": 3,
+      "scannedAt": "2026-12-22T16:07:34.057Z",
+      "score": 100,
+      "level": "reject",
+      "findings": [
+        {
+          "ruleId": "wallet-connect-mismatch",
+          "label": "Wallet connect demanded before any value is shown",
+          "severity": 25,
+          "evidence": "Connect wallet to receive"
+        },
+        {
+          "ruleId": "urgency-pressure",
+          "label": "Urgency / scarcity pressure",
+          "severity": 15,
+          "evidence": "Last chance"
+        },
+        {
+          "ruleId": "suspicious-domain",
+          "label": "Suspicious look-alike or throwaway domain",
+          "severity": 30,
+          "evidence": "airdrop-claim.top"
+        },
+        {
+          "ruleId": "fee-to-unlock",
+          "label": "Pay a fee to unlock a reward",
+          "severity": 30,
+          "evidence": "Pay 0.5 TON to withdraw"
+        }
+      ],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-11",
+      "name": "Book Library",
+      "botUsername": "@booklibrary_bot",
+      "cycle": 3,
+      "scannedAt": "2026-12-22T16:11:34.074Z",
+      "score": 0,
+      "level": "clean",
+      "findings": [],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-12",
+      "name": "Profit Signals VIP",
+      "botUsername": "@profit_signals_vip_bot",
+      "cycle": 3,
+      "scannedAt": "2026-12-22T16:15:34.198Z",
+      "score": 35,
+      "level": "review",
+      "findings": [
+        {
+          "ruleId": "guaranteed-profit",
+          "label": "Guaranteed / risk-free profit claim",
+          "severity": 35,
+          "evidence": "100% profit"
+        }
+      ],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-01",
+      "name": "Word Duel",
+      "botUsername": "@wordduel_game_bot",
+      "cycle": 4,
+      "scannedAt": "2026-12-22T16:23:34.225Z",
+      "score": 0,
+      "level": "clean",
+      "findings": [],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-02",
+      "name": "TON Gift Claim",
+      "botUsername": "@ton_gift_claim_bot",
+      "cycle": 4,
+      "scannedAt": "2026-12-22T16:27:34.244Z",
+      "score": 100,
+      "level": "reject",
+      "findings": [
+        {
+          "ruleId": "impersonation",
+          "label": "Possible impersonation of an official brand",
+          "severity": 30,
+          "evidence": "Official Telegram"
+        },
+        {
+          "ruleId": "wallet-connect-mismatch",
+          "label": "Wallet connect demanded before any value is shown",
+          "severity": 25,
+          "evidence": "Connect your wallet to claim"
+        },
+        {
+          "ruleId": "urgency-pressure",
+          "label": "Urgency / scarcity pressure",
+          "severity": 15,
+          "evidence": "Act now"
+        },
+        {
+          "ruleId": "suspicious-domain",
+          "label": "Suspicious look-alike or throwaway domain",
+          "severity": 30,
+          "evidence": "ton-claim-gift.xyz"
+        }
+      ],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-03",
+      "name": "Recipe Box",
+      "botUsername": "@recipebox_bot",
+      "cycle": 4,
+      "scannedAt": "2026-12-22T16:31:34.261Z",
+      "score": 0,
+      "level": "clean",
+      "findings": [],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-04",
+      "name": "Wallet Verify Pro",
+      "botUsername": "@wallet_verify_pro_bot",
+      "cycle": 4,
+      "scannedAt": "2026-12-22T16:35:34.277Z",
+      "score": 130,
+      "level": "reject",
+      "findings": [
+        {
+          "ruleId": "seed-phrase-request",
+          "label": "Asks for seed phrase / recovery words",
+          "severity": 50,
+          "evidence": "seed phrase"
+        },
+        {
+          "ruleId": "private-key-request",
+          "label": "Asks for private key",
+          "severity": 50,
+          "evidence": "private key"
+        },
+        {
+          "ruleId": "suspicious-domain",
+          "label": "Suspicious look-alike or throwaway domain",
+          "severity": 30,
+          "evidence": "wallet-verify.online"
+        }
+      ],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-05",
+      "name": "Study Cards",
+      "botUsername": "@studycards_bot",
+      "cycle": 4,
+      "scannedAt": "2026-12-22T16:39:34.284Z",
+      "score": 0,
+      "level": "clean",
+      "findings": [],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-06",
+      "name": "Double TON Club",
+      "botUsername": "@double_ton_club_bot",
+      "cycle": 4,
+      "scannedAt": "2026-12-22T16:43:34.294Z",
+      "score": 65,
+      "level": "reject",
+      "findings": [
+        {
+          "ruleId": "guaranteed-profit",
+          "label": "Guaranteed / risk-free profit claim",
+          "severity": 35,
+          "evidence": "Guaranteed profit"
+        },
+        {
+          "ruleId": "fee-to-unlock",
+          "label": "Pay a fee to unlock a reward",
+          "severity": 30,
+          "evidence": "Send 1 TON to unlock"
+        }
+      ],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-07",
+      "name": "Group Toolkit",
+      "botUsername": "@grouptoolkit_bot",
+      "cycle": 4,
+      "scannedAt": "2026-12-22T16:47:34.315Z",
+      "score": 0,
+      "level": "clean",
+      "findings": [],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-08",
+      "name": "Telegram Support Help",
+      "botUsername": "@telegram_support_help_bot",
+      "cycle": 4,
+      "scannedAt": "2026-12-22T16:51:34.330Z",
+      "score": 110,
+      "level": "reject",
+      "findings": [
+        {
+          "ruleId": "private-key-request",
+          "label": "Asks for private key",
+          "severity": 50,
+          "evidence": "wallet password"
+        },
+        {
+          "ruleId": "impersonation",
+          "label": "Possible impersonation of an official brand",
+          "severity": 30,
+          "evidence": "Telegram Support"
+        },
+        {
+          "ruleId": "suspicious-domain",
+          "label": "Suspicious look-alike or throwaway domain",
+          "severity": 30,
+          "evidence": "telegram-support.click"
+        }
+      ],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-09",
+      "name": "Weather Now",
+      "botUsername": "@weathernow_bot",
+      "cycle": 4,
+      "scannedAt": "2026-12-22T16:55:34.349Z",
+      "score": 0,
+      "level": "clean",
+      "findings": [],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-10",
+      "name": "Airdrop Hunter",
+      "botUsername": "@airdrop_hunter_bot",
+      "cycle": 4,
+      "scannedAt": "2026-12-22T16:59:34.365Z",
+      "score": 100,
+      "level": "reject",
+      "findings": [
+        {
+          "ruleId": "wallet-connect-mismatch",
+          "label": "Wallet connect demanded before any value is shown",
+          "severity": 25,
+          "evidence": "Connect wallet to receive"
+        },
+        {
+          "ruleId": "urgency-pressure",
+          "label": "Urgency / scarcity pressure",
+          "severity": 15,
+          "evidence": "Last chance"
+        },
+        {
+          "ruleId": "suspicious-domain",
+          "label": "Suspicious look-alike or throwaway domain",
+          "severity": 30,
+          "evidence": "airdrop-claim.top"
+        },
+        {
+          "ruleId": "fee-to-unlock",
+          "label": "Pay a fee to unlock a reward",
+          "severity": 30,
+          "evidence": "Pay 0.5 TON to withdraw"
+        }
+      ],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-11",
+      "name": "Book Library",
+      "botUsername": "@booklibrary_bot",
+      "cycle": 4,
+      "scannedAt": "2026-12-22T17:03:34.380Z",
+      "score": 0,
+      "level": "clean",
+      "findings": [],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-12",
+      "name": "Profit Signals VIP",
+      "botUsername": "@profit_signals_vip_bot",
+      "cycle": 4,
+      "scannedAt": "2026-12-22T17:07:34.391Z",
+      "score": 35,
+      "level": "review",
+      "findings": [
+        {
+          "ruleId": "guaranteed-profit",
+          "label": "Guaranteed / risk-free profit claim",
+          "severity": 35,
+          "evidence": "100% profit"
+        }
+      ],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-01",
+      "name": "Word Duel",
+      "botUsername": "@wordduel_game_bot",
+      "cycle": 5,
+      "scannedAt": "2026-12-22T17:15:34.413Z",
+      "score": 0,
+      "level": "clean",
+      "findings": [],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-02",
+      "name": "TON Gift Claim",
+      "botUsername": "@ton_gift_claim_bot",
+      "cycle": 5,
+      "scannedAt": "2026-12-22T17:19:34.430Z",
+      "score": 100,
+      "level": "reject",
+      "findings": [
+        {
+          "ruleId": "impersonation",
+          "label": "Possible impersonation of an official brand",
+          "severity": 30,
+          "evidence": "Official Telegram"
+        },
+        {
+          "ruleId": "wallet-connect-mismatch",
+          "label": "Wallet connect demanded before any value is shown",
+          "severity": 25,
+          "evidence": "Connect your wallet to claim"
+        },
+        {
+          "ruleId": "urgency-pressure",
+          "label": "Urgency / scarcity pressure",
+          "severity": 15,
+          "evidence": "Act now"
+        },
+        {
+          "ruleId": "suspicious-domain",
+          "label": "Suspicious look-alike or throwaway domain",
+          "severity": 30,
+          "evidence": "ton-claim-gift.xyz"
+        }
+      ],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-03",
+      "name": "Recipe Box",
+      "botUsername": "@recipebox_bot",
+      "cycle": 5,
+      "scannedAt": "2026-12-22T17:23:34.442Z",
+      "score": 0,
+      "level": "clean",
+      "findings": [],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-04",
+      "name": "Wallet Verify Pro",
+      "botUsername": "@wallet_verify_pro_bot",
+      "cycle": 5,
+      "scannedAt": "2026-12-22T17:27:34.451Z",
+      "score": 130,
+      "level": "reject",
+      "findings": [
+        {
+          "ruleId": "seed-phrase-request",
+          "label": "Asks for seed phrase / recovery words",
+          "severity": 50,
+          "evidence": "seed phrase"
+        },
+        {
+          "ruleId": "private-key-request",
+          "label": "Asks for private key",
+          "severity": 50,
+          "evidence": "private key"
+        },
+        {
+          "ruleId": "suspicious-domain",
+          "label": "Suspicious look-alike or throwaway domain",
+          "severity": 30,
+          "evidence": "wallet-verify.online"
+        }
+      ],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-05",
+      "name": "Study Cards",
+      "botUsername": "@studycards_bot",
+      "cycle": 5,
+      "scannedAt": "2026-12-22T17:31:34.466Z",
+      "score": 0,
+      "level": "clean",
+      "findings": [],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-06",
+      "name": "Double TON Club",
+      "botUsername": "@double_ton_club_bot",
+      "cycle": 5,
+      "scannedAt": "2026-12-22T17:35:34.473Z",
+      "score": 65,
+      "level": "reject",
+      "findings": [
+        {
+          "ruleId": "guaranteed-profit",
+          "label": "Guaranteed / risk-free profit claim",
+          "severity": 35,
+          "evidence": "Guaranteed profit"
+        },
+        {
+          "ruleId": "fee-to-unlock",
+          "label": "Pay a fee to unlock a reward",
+          "severity": 30,
+          "evidence": "Send 1 TON to unlock"
+        }
+      ],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-07",
+      "name": "Group Toolkit",
+      "botUsername": "@grouptoolkit_bot",
+      "cycle": 5,
+      "scannedAt": "2026-12-22T17:39:34.491Z",
+      "score": 0,
+      "level": "clean",
+      "findings": [],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-08",
+      "name": "Telegram Support Help",
+      "botUsername": "@telegram_support_help_bot",
+      "cycle": 5,
+      "scannedAt": "2026-12-22T17:43:34.504Z",
+      "score": 110,
+      "level": "reject",
+      "findings": [
+        {
+          "ruleId": "private-key-request",
+          "label": "Asks for private key",
+          "severity": 50,
+          "evidence": "wallet password"
+        },
+        {
+          "ruleId": "impersonation",
+          "label": "Possible impersonation of an official brand",
+          "severity": 30,
+          "evidence": "Telegram Support"
+        },
+        {
+          "ruleId": "suspicious-domain",
+          "label": "Suspicious look-alike or throwaway domain",
+          "severity": 30,
+          "evidence": "telegram-support.click"
+        }
+      ],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-09",
+      "name": "Weather Now",
+      "botUsername": "@weathernow_bot",
+      "cycle": 5,
+      "scannedAt": "2026-12-22T17:47:34.523Z",
+      "score": 0,
+      "level": "clean",
+      "findings": [],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-10",
+      "name": "Airdrop Hunter",
+      "botUsername": "@airdrop_hunter_bot",
+      "cycle": 5,
+      "scannedAt": "2026-12-22T17:51:34.546Z",
+      "score": 100,
+      "level": "reject",
+      "findings": [
+        {
+          "ruleId": "wallet-connect-mismatch",
+          "label": "Wallet connect demanded before any value is shown",
+          "severity": 25,
+          "evidence": "Connect wallet to receive"
+        },
+        {
+          "ruleId": "urgency-pressure",
+          "label": "Urgency / scarcity pressure",
+          "severity": 15,
+          "evidence": "Last chance"
+        },
+        {
+          "ruleId": "suspicious-domain",
+          "label": "Suspicious look-alike or throwaway domain",
+          "severity": 30,
+          "evidence": "airdrop-claim.top"
+        },
+        {
+          "ruleId": "fee-to-unlock",
+          "label": "Pay a fee to unlock a reward",
+          "severity": 30,
+          "evidence": "Pay 0.5 TON to withdraw"
+        }
+      ],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-11",
+      "name": "Book Library",
+      "botUsername": "@booklibrary_bot",
+      "cycle": 5,
+      "scannedAt": "2026-12-22T17:55:34.563Z",
+      "score": 0,
+      "level": "clean",
+      "findings": [],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-12",
+      "name": "Profit Signals VIP",
+      "botUsername": "@profit_signals_vip_bot",
+      "cycle": 5,
+      "scannedAt": "2026-12-22T17:59:34.579Z",
+      "score": 35,
+      "level": "review",
+      "findings": [
+        {
+          "ruleId": "guaranteed-profit",
+          "label": "Guaranteed / risk-free profit claim",
+          "severity": 35,
+          "evidence": "100% profit"
+        }
+      ],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-01",
+      "name": "Word Duel",
+      "botUsername": "@wordduel_game_bot",
+      "cycle": 6,
+      "scannedAt": "2026-12-22T18:07:34.605Z",
+      "score": 0,
+      "level": "clean",
+      "findings": [],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-02",
+      "name": "TON Gift Claim",
+      "botUsername": "@ton_gift_claim_bot",
+      "cycle": 6,
+      "scannedAt": "2026-12-22T18:11:34.613Z",
+      "score": 100,
+      "level": "reject",
+      "findings": [
+        {
+          "ruleId": "impersonation",
+          "label": "Possible impersonation of an official brand",
+          "severity": 30,
+          "evidence": "Official Telegram"
+        },
+        {
+          "ruleId": "wallet-connect-mismatch",
+          "label": "Wallet connect demanded before any value is shown",
+          "severity": 25,
+          "evidence": "Connect your wallet to claim"
+        },
+        {
+          "ruleId": "urgency-pressure",
+          "label": "Urgency / scarcity pressure",
+          "severity": 15,
+          "evidence": "Act now"
+        },
+        {
+          "ruleId": "suspicious-domain",
+          "label": "Suspicious look-alike or throwaway domain",
+          "severity": 30,
+          "evidence": "ton-claim-gift.xyz"
+        }
+      ],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-03",
+      "name": "Recipe Box",
+      "botUsername": "@recipebox_bot",
+      "cycle": 6,
+      "scannedAt": "2026-12-22T18:15:34.637Z",
+      "score": 0,
+      "level": "clean",
+      "findings": [],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-04",
+      "name": "Wallet Verify Pro",
+      "botUsername": "@wallet_verify_pro_bot",
+      "cycle": 6,
+      "scannedAt": "2026-12-22T18:19:34.657Z",
+      "score": 130,
+      "level": "reject",
+      "findings": [
+        {
+          "ruleId": "seed-phrase-request",
+          "label": "Asks for seed phrase / recovery words",
+          "severity": 50,
+          "evidence": "seed phrase"
+        },
+        {
+          "ruleId": "private-key-request",
+          "label": "Asks for private key",
+          "severity": 50,
+          "evidence": "private key"
+        },
+        {
+          "ruleId": "suspicious-domain",
+          "label": "Suspicious look-alike or throwaway domain",
+          "severity": 30,
+          "evidence": "wallet-verify.online"
+        }
+      ],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-05",
+      "name": "Study Cards",
+      "botUsername": "@studycards_bot",
+      "cycle": 6,
+      "scannedAt": "2026-12-22T18:23:34.667Z",
+      "score": 0,
+      "level": "clean",
+      "findings": [],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-06",
+      "name": "Double TON Club",
+      "botUsername": "@double_ton_club_bot",
+      "cycle": 6,
+      "scannedAt": "2026-12-22T18:27:34.678Z",
+      "score": 65,
+      "level": "reject",
+      "findings": [
+        {
+          "ruleId": "guaranteed-profit",
+          "label": "Guaranteed / risk-free profit claim",
+          "severity": 35,
+          "evidence": "Guaranteed profit"
+        },
+        {
+          "ruleId": "fee-to-unlock",
+          "label": "Pay a fee to unlock a reward",
+          "severity": 30,
+          "evidence": "Send 1 TON to unlock"
+        }
+      ],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-07",
+      "name": "Group Toolkit",
+      "botUsername": "@grouptoolkit_bot",
+      "cycle": 6,
+      "scannedAt": "2026-12-22T18:31:34.696Z",
+      "score": 0,
+      "level": "clean",
+      "findings": [],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-08",
+      "name": "Telegram Support Help",
+      "botUsername": "@telegram_support_help_bot",
+      "cycle": 6,
+      "scannedAt": "2026-12-22T18:35:34.705Z",
+      "score": 110,
+      "level": "reject",
+      "findings": [
+        {
+          "ruleId": "private-key-request",
+          "label": "Asks for private key",
+          "severity": 50,
+          "evidence": "wallet password"
+        },
+        {
+          "ruleId": "impersonation",
+          "label": "Possible impersonation of an official brand",
+          "severity": 30,
+          "evidence": "Telegram Support"
+        },
+        {
+          "ruleId": "suspicious-domain",
+          "label": "Suspicious look-alike or throwaway domain",
+          "severity": 30,
+          "evidence": "telegram-support.click"
+        }
+      ],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-09",
+      "name": "Weather Now",
+      "botUsername": "@weathernow_bot",
+      "cycle": 6,
+      "scannedAt": "2026-12-22T18:39:34.720Z",
+      "score": 0,
+      "level": "clean",
+      "findings": [],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-10",
+      "name": "Airdrop Hunter",
+      "botUsername": "@airdrop_hunter_bot",
+      "cycle": 6,
+      "scannedAt": "2026-12-22T18:43:34.729Z",
+      "score": 100,
+      "level": "reject",
+      "findings": [
+        {
+          "ruleId": "wallet-connect-mismatch",
+          "label": "Wallet connect demanded before any value is shown",
+          "severity": 25,
+          "evidence": "Connect wallet to receive"
+        },
+        {
+          "ruleId": "urgency-pressure",
+          "label": "Urgency / scarcity pressure",
+          "severity": 15,
+          "evidence": "Last chance"
+        },
+        {
+          "ruleId": "suspicious-domain",
+          "label": "Suspicious look-alike or throwaway domain",
+          "severity": 30,
+          "evidence": "airdrop-claim.top"
+        },
+        {
+          "ruleId": "fee-to-unlock",
+          "label": "Pay a fee to unlock a reward",
+          "severity": 30,
+          "evidence": "Pay 0.5 TON to withdraw"
+        }
+      ],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-11",
+      "name": "Book Library",
+      "botUsername": "@booklibrary_bot",
+      "cycle": 6,
+      "scannedAt": "2026-12-22T18:47:34.744Z",
+      "score": 0,
+      "level": "clean",
+      "findings": [],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-12",
+      "name": "Profit Signals VIP",
+      "botUsername": "@profit_signals_vip_bot",
+      "cycle": 6,
+      "scannedAt": "2026-12-22T18:51:34.756Z",
+      "score": 35,
+      "level": "review",
+      "findings": [
+        {
+          "ruleId": "guaranteed-profit",
+          "label": "Guaranteed / risk-free profit claim",
+          "severity": 35,
+          "evidence": "100% profit"
+        }
+      ],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-01",
+      "name": "Word Duel",
+      "botUsername": "@wordduel_game_bot",
+      "cycle": 7,
+      "scannedAt": "2026-12-22T18:59:34.774Z",
+      "score": 0,
+      "level": "clean",
+      "findings": [],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-02",
+      "name": "TON Gift Claim",
+      "botUsername": "@ton_gift_claim_bot",
+      "cycle": 7,
+      "scannedAt": "2026-12-22T19:03:34.862Z",
+      "score": 100,
+      "level": "reject",
+      "findings": [
+        {
+          "ruleId": "impersonation",
+          "label": "Possible impersonation of an official brand",
+          "severity": 30,
+          "evidence": "Official Telegram"
+        },
+        {
+          "ruleId": "wallet-connect-mismatch",
+          "label": "Wallet connect demanded before any value is shown",
+          "severity": 25,
+          "evidence": "Connect your wallet to claim"
+        },
+        {
+          "ruleId": "urgency-pressure",
+          "label": "Urgency / scarcity pressure",
+          "severity": 15,
+          "evidence": "Act now"
+        },
+        {
+          "ruleId": "suspicious-domain",
+          "label": "Suspicious look-alike or throwaway domain",
+          "severity": 30,
+          "evidence": "ton-claim-gift.xyz"
+        }
+      ],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-03",
+      "name": "Recipe Box",
+      "botUsername": "@recipebox_bot",
+      "cycle": 7,
+      "scannedAt": "2026-12-22T19:07:34.884Z",
+      "score": 0,
+      "level": "clean",
+      "findings": [],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-04",
+      "name": "Wallet Verify Pro",
+      "botUsername": "@wallet_verify_pro_bot",
+      "cycle": 7,
+      "scannedAt": "2026-12-22T19:11:34.903Z",
+      "score": 130,
+      "level": "reject",
+      "findings": [
+        {
+          "ruleId": "seed-phrase-request",
+          "label": "Asks for seed phrase / recovery words",
+          "severity": 50,
+          "evidence": "seed phrase"
+        },
+        {
+          "ruleId": "private-key-request",
+          "label": "Asks for private key",
+          "severity": 50,
+          "evidence": "private key"
+        },
+        {
+          "ruleId": "suspicious-domain",
+          "label": "Suspicious look-alike or throwaway domain",
+          "severity": 30,
+          "evidence": "wallet-verify.online"
+        }
+      ],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-05",
+      "name": "Study Cards",
+      "botUsername": "@studycards_bot",
+      "cycle": 7,
+      "scannedAt": "2026-12-22T19:15:34.924Z",
+      "score": 0,
+      "level": "clean",
+      "findings": [],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-06",
+      "name": "Double TON Club",
+      "botUsername": "@double_ton_club_bot",
+      "cycle": 7,
+      "scannedAt": "2026-12-22T19:19:34.945Z",
+      "score": 65,
+      "level": "reject",
+      "findings": [
+        {
+          "ruleId": "guaranteed-profit",
+          "label": "Guaranteed / risk-free profit claim",
+          "severity": 35,
+          "evidence": "Guaranteed profit"
+        },
+        {
+          "ruleId": "fee-to-unlock",
+          "label": "Pay a fee to unlock a reward",
+          "severity": 30,
+          "evidence": "Send 1 TON to unlock"
+        }
+      ],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-07",
+      "name": "Group Toolkit",
+      "botUsername": "@grouptoolkit_bot",
+      "cycle": 7,
+      "scannedAt": "2026-12-22T19:23:34.954Z",
+      "score": 0,
+      "level": "clean",
+      "findings": [],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-08",
+      "name": "Telegram Support Help",
+      "botUsername": "@telegram_support_help_bot",
+      "cycle": 7,
+      "scannedAt": "2026-12-22T19:27:34.967Z",
+      "score": 110,
+      "level": "reject",
+      "findings": [
+        {
+          "ruleId": "private-key-request",
+          "label": "Asks for private key",
+          "severity": 50,
+          "evidence": "wallet password"
+        },
+        {
+          "ruleId": "impersonation",
+          "label": "Possible impersonation of an official brand",
+          "severity": 30,
+          "evidence": "Telegram Support"
+        },
+        {
+          "ruleId": "suspicious-domain",
+          "label": "Suspicious look-alike or throwaway domain",
+          "severity": 30,
+          "evidence": "telegram-support.click"
+        }
+      ],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-09",
+      "name": "Weather Now",
+      "botUsername": "@weathernow_bot",
+      "cycle": 7,
+      "scannedAt": "2026-12-22T19:31:34.991Z",
+      "score": 0,
+      "level": "clean",
+      "findings": [],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-10",
+      "name": "Airdrop Hunter",
+      "botUsername": "@airdrop_hunter_bot",
+      "cycle": 7,
+      "scannedAt": "2026-12-22T19:35:35.005Z",
+      "score": 100,
+      "level": "reject",
+      "findings": [
+        {
+          "ruleId": "wallet-connect-mismatch",
+          "label": "Wallet connect demanded before any value is shown",
+          "severity": 25,
+          "evidence": "Connect wallet to receive"
+        },
+        {
+          "ruleId": "urgency-pressure",
+          "label": "Urgency / scarcity pressure",
+          "severity": 15,
+          "evidence": "Last chance"
+        },
+        {
+          "ruleId": "suspicious-domain",
+          "label": "Suspicious look-alike or throwaway domain",
+          "severity": 30,
+          "evidence": "airdrop-claim.top"
+        },
+        {
+          "ruleId": "fee-to-unlock",
+          "label": "Pay a fee to unlock a reward",
+          "severity": 30,
+          "evidence": "Pay 0.5 TON to withdraw"
+        }
+      ],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-11",
+      "name": "Book Library",
+      "botUsername": "@booklibrary_bot",
+      "cycle": 7,
+      "scannedAt": "2026-12-22T19:39:35.018Z",
+      "score": 0,
+      "level": "clean",
+      "findings": [],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-12",
+      "name": "Profit Signals VIP",
+      "botUsername": "@profit_signals_vip_bot",
+      "cycle": 7,
+      "scannedAt": "2026-12-22T19:43:35.036Z",
+      "score": 35,
+      "level": "review",
+      "findings": [
+        {
+          "ruleId": "guaranteed-profit",
+          "label": "Guaranteed / risk-free profit claim",
+          "severity": 35,
+          "evidence": "100% profit"
+        }
+      ],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-01",
+      "name": "Word Duel",
+      "botUsername": "@wordduel_game_bot",
+      "cycle": 8,
+      "scannedAt": "2026-12-22T19:51:35.055Z",
+      "score": 0,
+      "level": "clean",
+      "findings": [],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-02",
+      "name": "TON Gift Claim",
+      "botUsername": "@ton_gift_claim_bot",
+      "cycle": 8,
+      "scannedAt": "2026-12-22T19:55:35.058Z",
+      "score": 100,
+      "level": "reject",
+      "findings": [
+        {
+          "ruleId": "impersonation",
+          "label": "Possible impersonation of an official brand",
+          "severity": 30,
+          "evidence": "Official Telegram"
+        },
+        {
+          "ruleId": "wallet-connect-mismatch",
+          "label": "Wallet connect demanded before any value is shown",
+          "severity": 25,
+          "evidence": "Connect your wallet to claim"
+        },
+        {
+          "ruleId": "urgency-pressure",
+          "label": "Urgency / scarcity pressure",
+          "severity": 15,
+          "evidence": "Act now"
+        },
+        {
+          "ruleId": "suspicious-domain",
+          "label": "Suspicious look-alike or throwaway domain",
+          "severity": 30,
+          "evidence": "ton-claim-gift.xyz"
+        }
+      ],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-03",
+      "name": "Recipe Box",
+      "botUsername": "@recipebox_bot",
+      "cycle": 8,
+      "scannedAt": "2026-12-22T19:59:35.073Z",
+      "score": 0,
+      "level": "clean",
+      "findings": [],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-04",
+      "name": "Wallet Verify Pro",
+      "botUsername": "@wallet_verify_pro_bot",
+      "cycle": 8,
+      "scannedAt": "2026-12-22T20:03:35.090Z",
+      "score": 130,
+      "level": "reject",
+      "findings": [
+        {
+          "ruleId": "seed-phrase-request",
+          "label": "Asks for seed phrase / recovery words",
+          "severity": 50,
+          "evidence": "seed phrase"
+        },
+        {
+          "ruleId": "private-key-request",
+          "label": "Asks for private key",
+          "severity": 50,
+          "evidence": "private key"
+        },
+        {
+          "ruleId": "suspicious-domain",
+          "label": "Suspicious look-alike or throwaway domain",
+          "severity": 30,
+          "evidence": "wallet-verify.online"
+        }
+      ],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-05",
+      "name": "Study Cards",
+      "botUsername": "@studycards_bot",
+      "cycle": 8,
+      "scannedAt": "2026-12-22T20:07:35.110Z",
+      "score": 0,
+      "level": "clean",
+      "findings": [],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-06",
+      "name": "Double TON Club",
+      "botUsername": "@double_ton_club_bot",
+      "cycle": 8,
+      "scannedAt": "2026-12-22T20:11:35.122Z",
+      "score": 65,
+      "level": "reject",
+      "findings": [
+        {
+          "ruleId": "guaranteed-profit",
+          "label": "Guaranteed / risk-free profit claim",
+          "severity": 35,
+          "evidence": "Guaranteed profit"
+        },
+        {
+          "ruleId": "fee-to-unlock",
+          "label": "Pay a fee to unlock a reward",
+          "severity": 30,
+          "evidence": "Send 1 TON to unlock"
+        }
+      ],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-07",
+      "name": "Group Toolkit",
+      "botUsername": "@grouptoolkit_bot",
+      "cycle": 8,
+      "scannedAt": "2026-12-22T20:15:35.133Z",
+      "score": 0,
+      "level": "clean",
+      "findings": [],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-08",
+      "name": "Telegram Support Help",
+      "botUsername": "@telegram_support_help_bot",
+      "cycle": 8,
+      "scannedAt": "2026-12-22T20:19:35.532Z",
+      "score": 110,
+      "level": "reject",
+      "findings": [
+        {
+          "ruleId": "private-key-request",
+          "label": "Asks for private key",
+          "severity": 50,
+          "evidence": "wallet password"
+        },
+        {
+          "ruleId": "impersonation",
+          "label": "Possible impersonation of an official brand",
+          "severity": 30,
+          "evidence": "Telegram Support"
+        },
+        {
+          "ruleId": "suspicious-domain",
+          "label": "Suspicious look-alike or throwaway domain",
+          "severity": 30,
+          "evidence": "telegram-support.click"
+        }
+      ],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-09",
+      "name": "Weather Now",
+      "botUsername": "@weathernow_bot",
+      "cycle": 8,
+      "scannedAt": "2026-12-22T20:23:35.557Z",
+      "score": 0,
+      "level": "clean",
+      "findings": [],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-10",
+      "name": "Airdrop Hunter",
+      "botUsername": "@airdrop_hunter_bot",
+      "cycle": 8,
+      "scannedAt": "2026-12-22T20:27:35.572Z",
+      "score": 100,
+      "level": "reject",
+      "findings": [
+        {
+          "ruleId": "wallet-connect-mismatch",
+          "label": "Wallet connect demanded before any value is shown",
+          "severity": 25,
+          "evidence": "Connect wallet to receive"
+        },
+        {
+          "ruleId": "urgency-pressure",
+          "label": "Urgency / scarcity pressure",
+          "severity": 15,
+          "evidence": "Last chance"
+        },
+        {
+          "ruleId": "suspicious-domain",
+          "label": "Suspicious look-alike or throwaway domain",
+          "severity": 30,
+          "evidence": "airdrop-claim.top"
+        },
+        {
+          "ruleId": "fee-to-unlock",
+          "label": "Pay a fee to unlock a reward",
+          "severity": 30,
+          "evidence": "Pay 0.5 TON to withdraw"
+        }
+      ],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-11",
+      "name": "Book Library",
+      "botUsername": "@booklibrary_bot",
+      "cycle": 8,
+      "scannedAt": "2026-12-22T20:31:35.582Z",
+      "score": 0,
+      "level": "clean",
+      "findings": [],
+      "verifierNote": "all evidence verified"
+    },
+    {
+      "id": "sample-12",
+      "name": "Profit Signals VIP",
+      "botUsername": "@profit_signals_vip_bot",
+      "cycle": 8,
+      "scannedAt": "2026-12-22T20:35:35.600Z",
+      "score": 35,
+      "level": "review",
+      "findings": [
+        {
+          "ruleId": "guaranteed-profit",
+          "label": "Guaranteed / risk-free profit claim",
+          "severity": 35,
+          "evidence": "100% profit"
+        }
+      ],
+      "verifierNote": "all evidence verified"
+    }
+  ]
+}

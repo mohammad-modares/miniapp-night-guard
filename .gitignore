@@ -1,0 +1,6 @@
+node_modules/
+.omega/
+runs/state.json
+runs/events.jsonl
+runs/morning-report.md
+.env

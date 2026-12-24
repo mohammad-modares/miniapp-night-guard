@@ -5,6 +5,8 @@ marketplace submission manifests overnight for scam/drainer patterns, verifies
 every finding against quoted evidence, checkpoints after every item so a crash
 never loses or repeats work, and writes a morning report for a human decision.
 
+**Demo video:** https://youtu.be/xU7pKMSUkow
+
 Built for the **Night Shift AI Hackathon** (WeMakeDevs) with **Tirion** (Sonar's
 coding agent) running a free local model via **Ollama** (`qwen2.5:3b`), and
 **Omega** by Future AGI (`@future-agi/omega-core`, `@future-agi/omega-sdk`,
